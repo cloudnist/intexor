@@ -1,0 +1,62 @@
+{
+  "name": "intexor",
+  "version": "1.0.0",
+  "description": "A lightweight React localization library with context and persistence.",
+  "license": "MIT",
+  "homepage": "https://docs.cloudnist.com/intexor",
+  "bugs": {
+    "url": "https://github.com/cloudnist/intexor/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cloudnist/intexor.git"
+  },
+  "sideEffects": false,
+  "author": "Cloudnist",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/index.cjs",
+      "import": "./dist/index.mjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "intexor",
+    "i18n",
+    "localization",
+    "react",
+    "typescript",
+    "context",
+    "translations"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.5.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "jsdom": "^27.2.0",
+    "tsdown": "^0.15.2",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  },
+  "peerDependencies": {
+    "react": ">=16.8",
+    "react-dom": ">=16.8"
+  }
+}
